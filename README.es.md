@@ -2,7 +2,7 @@
 
 **Especialista en ciencia de datos agrícola · Ingeniería de IA**
 
-Ingeniero agrónomo que construye IA para el campo: modelos predictivos, visión por computador y sistemas RAG que convierten datos del cultivo en decisiones agronómicas. Hoy en ciencia de datos en Hortifrut (Perú); antes, ciencia de datos en I+D e investigación en mejoramiento genético en Camposol.
+Agrónomo que construye IA para el campo: modelos predictivos, visión por computador y sistemas RAG que convierten datos del cultivo en decisiones agronómicas. Hoy en ciencia de datos en Hortifrut (Perú); antes, ciencia de datos en I+D e investigación en mejoramiento genético en Camposol.
 
 [Portafolio](https://alexprietoromani.github.io/) · [LinkedIn](https://www.linkedin.com/in/alex-prieto-romani/) · [Charlas](https://alexprietoromani.github.io/charlas/) · [Correo](mailto:alexprieto1997@gmail.com) · [Read in English](README.md)
 
@@ -11,7 +11,7 @@ Ingeniero agrónomo que construye IA para el campo: modelos predictivos, visión
 | Proyecto | Problema que resuelve | Evidencia |
 |---|---|---|
 | [**AgroVisión**](https://github.com/AlexPrietoRomani/AgroVision) | NDVI satelital, clima y preguntas en lenguaje natural sobre cada parcela, en un solo lugar | [Demo en vivo](https://alexp97-agrovision.hf.space) |
-| [**Alucinaciones en LLMs agrícolas**](https://github.com/AlexPrietoRomani/TFM-hallucination) | ¿Un agente que se autocorrige alucina menos que un RAG simple en fitosanidad? | ~3.500 evaluaciones: el doble de latencia, sin mejora significativa en fidelidad |
+| [**Alucinaciones en LLMs agrícolas (TFM)**](https://github.com/AlexPrietoRomani/TFM-hallucination) | ¿Un agente que se autocorrige alucina menos que un RAG simple en fitosanidad? | ~3.500 evaluaciones: el doble de latencia, sin mejora significativa en fidelidad |
 | [**Strata-Reader**](https://github.com/AlexPrietoRomani/strata-reader) | Conversión local de PDF científicos a Markdown limpio para RAG | [Publicado en PyPI](https://pypi.org/project/strata-reader/) |
 | [**AgriSearch**](https://github.com/AlexPrietoRomani/AgriSearch) | Revisiones sistemáticas para investigación agrícola según PRISMA 2020 | 9 bases de datos científicas, active learning en Rust |
 | [**Enfermedades en hojas de café**](https://github.com/AlexPrietoRomani/detection-diseases-coffee) | ¿Qué modelo YOLO es ligero y sigue siendo preciso? | mAP50 de 0,97 en validación con YOLO11n |

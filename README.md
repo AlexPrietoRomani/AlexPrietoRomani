@@ -11,7 +11,7 @@ Agronomist building AI for the field: predictive models, computer vision and RAG
 | Project | Problem it solves | Evidence |
 |---|---|---|
 | [**AgroVisión**](https://github.com/AlexPrietoRomani/AgroVision) | Satellite NDVI, weather and natural-language questions about each field, in one place | [Live demo](https://alexp97-agrovision.hf.space) |
-| [**Agricultural LLM hallucinations**](https://github.com/AlexPrietoRomani/TFM-hallucination) | Does a self-correcting agent hallucinate less than plain RAG on crop protection questions? | ~3,500 evaluations: twice the latency, no significant faithfulness gain |
+| [**Agricultural LLM hallucinations (master's thesis)**](https://github.com/AlexPrietoRomani/TFM-hallucination) | Does a self-correcting agent hallucinate less than plain RAG on crop protection questions? | ~3,500 evaluations: twice the latency, no significant faithfulness gain |
 | [**Strata-Reader**](https://github.com/AlexPrietoRomani/strata-reader) | Local conversion of scientific PDFs to clean Markdown for RAG | [Published on PyPI](https://pypi.org/project/strata-reader/) |
 | [**AgriSearch**](https://github.com/AlexPrietoRomani/AgriSearch) | Systematic reviews for agricultural research, following PRISMA 2020 | 9 scientific databases, active learning in Rust |
 | [**Coffee leaf disease detection**](https://github.com/AlexPrietoRomani/detection-diseases-coffee) | Which YOLO model is light enough to use and still accurate? | 0.97 validation mAP50 with YOLO11n |
