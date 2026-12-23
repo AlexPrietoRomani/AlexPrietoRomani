@@ -1,6 +1,6 @@
 # Alex Prieto Romani
 
-**Senior Data Scientist en agricultura · Ingeniería de IA**
+**Especialista en ciencia de datos agrícola · Ingeniería de IA**
 
 Ingeniero agrónomo que construye IA para el campo: modelos predictivos, visión por computador y sistemas RAG que convierten datos del cultivo en decisiones agronómicas. Hoy en ciencia de datos en Hortifrut (Perú); antes, ciencia de datos en I+D e investigación en mejoramiento genético en Camposol.
 
@@ -22,6 +22,7 @@ Ingeniero agrónomo que construye IA para el campo: modelos predictivos, visión
 - **Modelado:** Python, R, SQL, scikit-learn, PyTorch, TensorFlow, YOLO
 - **Sistemas con LLM:** LangGraph, LangChain, Qdrant, Ollama, RAGAS
 - **Geoespacial:** Sentinel-2, Google Earth Engine, PostGIS, QGIS
+- **Nube:** AWS (SageMaker, S3, Glue, Amplify)
 - **Entrega:** FastAPI, Docker, Streamlit, Shiny, Power BI
 
 ## Charlas

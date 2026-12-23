@@ -1,6 +1,6 @@
 # Alex Prieto Romani
 
-**Senior Data Scientist in Agriculture · AI Engineering**
+**Agriculture Data Science Specialist · AI Engineering**
 
 Agronomist building AI for the field: predictive models, computer vision and RAG systems that turn crop data into agronomic decisions. Currently in data science at Hortifrut (Peru); previously R&D data science and plant breeding research at Camposol.
 
@@ -22,6 +22,7 @@ Agronomist building AI for the field: predictive models, computer vision and RAG
 - **Modelling:** Python, R, SQL, scikit-learn, PyTorch, TensorFlow, YOLO
 - **LLM systems:** LangGraph, LangChain, Qdrant, Ollama, RAGAS
 - **Geospatial:** Sentinel-2, Google Earth Engine, PostGIS, QGIS
+- **Cloud:** AWS (SageMaker, S3, Glue, Amplify)
 - **Delivery:** FastAPI, Docker, Streamlit, Shiny, Power BI
 
 ## Talks
